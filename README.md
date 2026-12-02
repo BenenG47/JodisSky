@@ -1,44 +1,36 @@
-# Jodi's Sky - Weather Overhaul 4.2
+# Jodi's Sky - Weather Overhaul 5.0
 
-**Day, night, weather and a city that is still out there, for Jodi's Office, the Abandoned Hangar and Testing Grounds in *The Killing Antidote*. Rain and wind that blow, sway and soak her. All set from AltUI.**
+**Day, night, weather and a city that is still out there, for Jodi's Office, the Abandoned Hangar and Testing Grounds in *The Killing Antidote*. Rain, wind, storms and sky moods. All set from AltUI.**
 
-A grey storm rolling over the towers, rain slanting past the windows in the gusts, thunder a few seconds after the flash. Jodi caught outside in it: rain beading on her skin, dripping from her chin and fingertips, her hair darkening as it soaks. Back inside, she's still shivering, and the sneezes come. Or a quiet night under a red moon, the room lit only by her lamps, the street muffled far below.
+> **Which version do I need?**
+> - **Jodi's Sky 5.0 (this one) = the weather only.** For the water on Jodi (wet skin, beads, drips, wet hair and clothes), add **[Jodi's Skin](https://github.com/BenenG47/JodisSkin)** - a separate mod that works with it or on its own.
+> - **Jodi's Sky 4.2 - ALL IN ONE** (weather + water on Jodi, no Jodi's Skin needed) stays available as an optional download. **Don't combine 4.2 with Jodi's Skin.**
 
-![Jodi soaked in the rain behind a fence, a red moon over the hangar](images/v4_thumbnail.png)
+A grey storm rolling over the towers, rain slanting past the windows in the gusts, thunder a few seconds after the flash. Or a quiet night under a red moon, the room lit only by her lamps, the street muffled far below. With Jodi's Skin, she gets soaked in it: rain beading on her skin, dripping from her chin and fingertips, her hair darkening as it soaks.
+
+![Jodi soaked in the rain behind a fence, a red moon over the hangar (with Jodi's Skin)](images/v4_thumbnail.png)
 
 ---
 
-## What's new in 4.2
+## What's new in 5.0
 
-- **Much lighter on your PC.** Only what you switch on is loaded: an unticked box loads nothing, when a map starts or while you play, and ticking one loads it at once. On other maps the mod does nothing at all. The load when a map starts is a fraction of what it was, and the first rain no longer hitches.
-- **Drips only up close** (on by default): the drops hanging from Jodi run while the camera is close to her, where you can see them - a big frame-rate gain in normal play. Untick it to keep them all the time.
-- **Rain washes blood & dirt off her skin** (Water on Jodi tab): out in the rain, the blood and dirt on her skin fade, down to a level and at a speed you choose. A new wound still bleeds.
-- **Wet clothes that move:** skirts, coats and other garments with cloth now get their water drawn into the fabric, swinging with the hem; their colour and damage keep following as on a dry garment.
-- **Hair drips remembered per hairstyle**, with a button to reset the current hairstyle's spots.
-- **Puddles** fill faster in the rain and dry slowly after it stops, instead of vanishing with it.
-- **Fixes:** see-through stockings no longer flicker in the rain; the rain and the water now blur with photo mode's depth of field instead of staying sharp; it works alongside AltUI's *Clothes follow the body shape* (no more frozen hair) and leaves AltUI's oil and the shower alone; the wind is only heard when there is wind.
-- **New defaults:** *Hair and clothes wind* 50 %, *Hair freedom* 500 %, *Clothes freedom* 150 %, night from 18:00 with *Follow the clock*.
-- *Screen drops* are gone for now; they'll come back once they look better.
+- **One job each: Jodi's Sky is the weather, [Jodi's Skin](https://github.com/BenenG47/JodisSkin) is the water on Jodi.** The water moved to its own mod, which can also make her wet without any rain, on any map. Together they work exactly like 4.2 did.
+- **Lighter:** Jodi's Sky alone carries no water code or textures at all.
+- **The two talk to each other:** Jodi's Sky tells Jodi's Skin about the rain on her and the wind, so she gets wet in the rain and the drips sway in the gusts, as before.
+- **Your 4.2 settings come along:** 5.0 keeps your weather settings, and the first time Jodi's Skin starts next to it, your 4.2 water settings move over to Jodi's Skin (once).
+- **Alone, she stays dry** but still catches a cold after a long soak, and the splashes still bounce off her (Jodi tab, *Splashes on Jodi*).
+- The first tab starts with a line telling you whether the water is drawn by Jodi's Skin, or that you can install it.
 
-## What's new in 4.1
+<details>
+<summary>What was new in 4.2, 4.1 and 4.0</summary>
 
-- **A third map: Testing Grounds.** The whole sky, the 3D rain, puddles and water on Jodi now work there too, exactly as in the hangar.
-- **Wind you can see and hear.** Jodi's hair and clothes blow in the wind and its gusts; the rain and the drips hanging from her sway and snap with the same gusts. Outside you hear it in the trees, over the water, and howling in a gale - muffled when she's indoors.
-- **A new "Wind" tab** with everything about it: how much her hair and clothes move, gusts, the rain's slant, the wind's sound.
-- **Jodi reacts to what you can actually hear.** With the street or the thunder turned down, she gasps less - and never at a sound you've muted.
-- **Quick wheel:** three actions of its own, with icons, in AltUI's *Actions* list: **Night on / off**, **Rain on / off**, **Fog on / off**.
-- *Jodi's Office* is now the first tab.
+**4.2:** much lighter on your PC (only what you switch on is loaded); drips only up close; rain washes blood & dirt off her skin; wet clothes that move; hair drips remembered per hairstyle; puddles dry slowly after the rain; fixes (see-through stockings, photo mode's depth of field, AltUI's *Clothes follow the body shape*, oil and the shower); new defaults. *Screen drops* gone for now.
 
-## What's new in 4.0
+**4.1:** a third map, Testing Grounds; wind you can see and hear, with a new "Wind" tab; Jodi reacts to what you can actually hear; quick wheel actions **Night on / off**, **Rain on / off**, **Fog on / off**; *Jodi's Office* first.
 
-- **A second map: the Abandoned Hangar.** The whole sky (day, night, moon, fog, storms) now works there too, with a real 3D rain you can walk through: drops at every distance, splashes, ripples and puddles on the ground, drops on the screen when the camera is out in it.
-- **The same rain in Jodi's Office.** The windows now show the same 3D rain as the hangar, leaning with the wind from every window, with drumming on the roof above her.
-- **Weather that changes by itself.** Random weather moves between clear, light, medium and heavy rain, mist and thick fog, calm and gales. One weather for the whole game: it follows Jodi from one map to the other.
-- **Sky moods.** Now and then a night under a **Blood moon** or a **Freezing blue** sky, or a **Cold grey day**.
-- **Water on Jodi.** Out in the rain her skin gets wet and glossy: rings where drops hit, beads that form and run, streams down her body, water on her clothes and hair, drops that hang and fall from her chin, nose, fingers, knees and hair tips. Her hair darkens as it soaks. She stays wet when she goes inside, and dries slowly.
-- **She can catch a cold.** Soaked for too long (worse at night, in the wind, in heavy rain), she starts to cough, then to sneeze. She tries to hold a sneeze in when she's aiming or when someone is close by, and zombies can hear her.
-- **A new "Jodi" tab:** her reactions, sneezing, and the **flashlight while aiming** (with the Glock or the Revolver, the flashlight key now switches the light while she aims).
-- **Clearer settings:** the page is split into tabs and folding sections, with clearer names.
+**4.0:** a second map, the Abandoned Hangar, with real 3D rain you can walk through; the same rain in Jodi's Office; random weather; sky moods (Blood moon, Freezing blue, Cold grey day); water on Jodi (now Jodi's Skin); she can catch a cold; the "Jodi" tab (reactions, sneezing, flashlight while aiming); tabs and folding sections.
+
+</details>
 
 ![Jodi in the storm under a red moon, rain slanting past her](images/v4_banner.png)
 
@@ -50,21 +42,19 @@ A grey storm rolling over the towers, rain slanting past the windows in the gust
 2. **[AltUI](https://www.nexusmods.com/thekillingantidote/mods/988) 3.0 or newer**: the settings page (tabs and sections) and the quick wheel.
    Without AltUI the mod still applies your last saved settings; you just can't change them.
 
-No UE4SS needed. **Optional:** the *VoiceTranslation* mod turns the loudspeaker's Chinese announcements into English.
+No UE4SS needed. **Recommended:** [Jodi's Skin](https://github.com/BenenG47/JodisSkin) for the water on Jodi. **Optional:** the *VoiceTranslation* mod turns the loudspeaker's Chinese announcements into English.
 
 ---
 
 ## Installation
 
-Copy `JodisSky.pak` into the game's `TheKillingAntidote\Mods\` folder (the game must be closed).
+Copy `JodisSky.pak` into the game's `TheKillingAntidote\Mods\` folder (the game must be closed). For the water on Jodi, also install **Jodi's Skin** (`JodisSkin.pak`, same folder).
 
-**Updating from 4.1 or 4.0?** Replace `JodisSky.pak`; your settings are kept, and the ones you never changed take the 4.2 defaults by themselves. "Reset this tab (sliders and switches)" sets a tab to the 4.2 defaults.
+**Updating from 4.2 (or older)?** Replace `JodisSky.pak` and add Jodi's Skin. Your weather settings are kept; your water settings move to Jodi's Skin the first time both run (the hair drip spots per hairstyle don't: place them again once). 5.0 saves to its own file, `JodisSky5.sav`, and never changes 4.2's `JodisSky.sav` - going back to 4.2 finds your old settings as they were.
 
-**Updating from 3.x?** The same: replace `JodisSky.pak`; your settings are kept and everything new starts at its default.
+**Going back to 4.2:** remove Jodi's Skin too. With 4.2, Jodi's Skin switches its water off and its *Now* line asks you to update.
 
-**Updating from 4.0?** *Hair and clothes wind* has a new, stronger scale. If you had changed it, it may look far too strong now: use the Wind tab's *Reset this tab's sliders*.
-
-**Uninstall:** delete `JodisSky.pak`. Its settings live in `%LOCALAPPDATA%\TheKillingAntidote\Saved\SaveGames\JodisSky.sav` and can be deleted too.
+**Uninstall:** delete `JodisSky.pak`. Its settings live in `%LOCALAPPDATA%\TheKillingAntidote\Saved\SaveGames\JodisSky5.sav` (and `JodisSky.sav` from 4.x) and can be deleted too.
 
 ---
 
@@ -76,6 +66,7 @@ Open AltUI's **Mods** tab, then **Jodi's Sky**. Every tab ends with three button
 
 ### Jodi's Office
 
+- **Water on Jodi:** one line - "drawn by Jodi's Skin" when it's there, otherwise how to get it.
 - **Room & windows:** your lamps (down to 0 %, the moon and the screens only), where the city haze starts, *Raindrop visibility, office* (the office's own: the drops through the windows are seen from far, so they need more), the drops and the water film on the panes.
 - **Street:** the city below, muffled by the glass, from the side of the street it happens in. *Calm ↔ Chaos* from long uneasy silences to a city still fighting all around you. *City* (glass, crashes, doors in the building; crows by day), *Zombies* (the Weeper, a Devourer's roar, the Nurse's laughter at night, someone running past…), *Screams*, *Gunfire*, the *Loudspeaker*. Sounds answer each other, and day and night feel different. On by default.
 - **Surprises:** *Occasional surprises* and *Uninvited*. What they do is in the spoiler section at the end.
@@ -97,7 +88,7 @@ The 3D rain's look and sound.
 ### Wind
 
 - **Hair & clothes:** *Hair and clothes wind*, *Hair freedom* and *Clothes freedom* (how far they may move; clothes clip above 200 %), *Gust size*, *Light-wind gusts*.
-- **Rain & drips:** *Wind slant* (without random weather), *Wind strength* (tones the wind down or up everywhere), *Gusts on rain*, *Gusts on drips*, *Wind on drips*, *Wind shield under a spot*, *Wind snaps threads*.
+- **Rain & drips:** *Wind slant* (without random weather), *Wind strength* (tones the wind down or up everywhere), *Gusts on rain*. (The wind on the drips is in Jodi's Skin.)
 - **Wind sound:** its volume, how much is heard indoors, how muffled, how much the gusts swell it. *Wind sound layers* (folded): trees, lake, blowing and howling, and the wind speeds they start at.
 
 ### Jodi
@@ -105,21 +96,14 @@ The 3D rain's look and sound.
 - **Jodi reacts:** she gasps when something happens close to her (a scream right below, a burst, a crash, a close thunder crack) and catches her breath; after an announcement she sighs. She reacts to what you can hear: the lower *Street volume* or *Thunder volume*, the rarer; muted, never.
 - **Sneezing:** soaked for a few minutes (*Catches a cold after*), she gets cold: first a cough, then sneezes now and then until she warms up again. *Sneeze now* lets you hear and pick your favourite sneeze, its look and its sound in *Sneeze look & sound*. *Zombies hear her sneeze* (and how far).
 - **Flashlight:** *Flashlight while aiming* - with the Glock or the Revolver she holds the flashlight under the gun; the flashlight key switches it on and off while she aims.
-
-### Water on Jodi
-
-*Wet skin* on, and the rain shows on her: *Getting wet* and *Drying time*, rings, beads, streams, clothes and hair water, **wet hair** (darker, glossier), **splashes on Jodi**, and **drips** from her body (pick the spots: chin, nose, nipples, elbows, knees, fingers…; *Drips only up close* runs them while the camera is near her). **Rain washes blood & dirt**: out in the rain her skin comes clean, down to *Washes down to* at *Washing speed*. *Keep wetness between maps*: she arrives in the office as wet as she left the hangar, and shows it in the main menu too.
-
-### Water: fine-tuning and Hair drips
-
-Everything about the hanging and falling drops, beads and streams, and the drips from her hair tips, for those who want to tune them. Folded by default; the defaults are tuned already.
+- **Splashes on Jodi:** the rain bouncing off her body, with its amount, size and brightness (*Splashes on Jodi extras*, folded).
 
 ---
 
 ## Good to know
 
-- It works in **Jodi's Office**, the **Abandoned Hangar** and **Testing Grounds**. Everywhere else it stays idle.
-- **Light on your PC:** whatever you switch off is not even loaded. The rain costs about 1 ms on a mid-range PC; the drips are the heaviest part, which is why they run only up close by default.
+- It works in **Jodi's Office**, the **Abandoned Hangar** and **Testing Grounds**. Everywhere else it stays idle (Jodi's Skin works on every map).
+- **Light on your PC:** whatever you switch off is not even loaded. The rain costs about 1 ms on a mid-range PC.
 - The street, the zombies and Jodi's gasps are **the game's own sounds**, straight from your game: a mod that replaces one of them is heard here too.
 - Another mod that changes the office's or the hangar's lights at the same time will fight with it; use one at a time.
 - The wardrobe mirror may show a few raindrops in the doorway toward the office, at some angles. It's the mirror's own short view distance; the rain itself is outside.
