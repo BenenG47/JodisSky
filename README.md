@@ -62,6 +62,8 @@ Copy `JodisSky.pak` into the game's `TheKillingAntidote\Mods\` folder (the game 
 
 Open AltUI's **Mods** tab, then **Jodi's Sky**. Every tab ends with three buttons: **Reset this tab's sliders**, **Reset this tab (sliders and switches)**, and on the first tab **Reset ALL tabs**. With AltUI's "+" at the top of the page you can save any combination as your own preset tile. The mod also comes with three: *Crimson Deluge*, *Pale Moon Plague* and *Silent Chill*.
 
+**Settings guide (PDF):** every tab explained, group by group - [JodisSky_5.0_Settings_Guide.pdf](JodisSky_5.0_Settings_Guide.pdf).
+
 **Quick wheel:** in AltUI's *Actions* tab, tick *Night on / off*, *Rain on / off* and *Fog on / off* (with icons) to put them in the wheel. *Fog on / off* remembers your fog and brings it back.
 
 ### Jodi's Office
