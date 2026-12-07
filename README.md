@@ -2,9 +2,7 @@
 
 **Day, night, weather and a city that is still out there, for Jodi's Office, the Abandoned Hangar, Testing Grounds and the Fast Food Restaurant in *The Killing Antidote*. Rain, snow, wind, storms and sky moods. All set from AltUI.**
 
-> **Which version do I need?**
-> - **Jodi's Sky 5.1 (this one) = the weather only.** For the water on Jodi (wet skin, beads, drips, wet hair and clothes), add **[Jodi's Skin](https://github.com/BenenG47/JodisSkin)** - a separate mod that works with it or on its own.
-> - **Jodi's Sky 4.2 - ALL IN ONE** (weather + water on Jodi, no Jodi's Skin needed) stays available as an optional download. **Don't combine 4.2 with Jodi's Skin.**
+> **Jodi's Sky is the weather.** For the water on Jodi (wet skin, beads, drips, wet hair and clothes), add **[Jodi's Skin](https://github.com/BenenG47/JodisSkin)** - a separate mod that works with it or on its own.
 
 A grey storm rolling over the towers, rain slanting past the windows in the gusts, thunder a few seconds after the flash. Or a quiet night under a red moon, the room lit only by her lamps, the street muffled far below. Or snow drifting past her windows all night, settling on the roofs below. With Jodi's Skin, she gets soaked in the rain: rain beading on her skin, dripping from her chin and fingertips, her hair darkening as it soaks.
 
