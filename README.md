@@ -1,6 +1,6 @@
 # Jodi's Sky - Weather Overhaul 5.1
 
-**Day, night, weather and a city that is still out there, for Jodi's Office, the Abandoned Hangar, Testing Grounds and the Fast Food Restaurant in *The Killing Antidote*. Rain, snow, wind, storms and sky moods. All set from AltUI.**
+**Day, night, weather and a city that is still out there, for Jodi's Office, Abandoned Hangar, Testing Grounds and Fast Food Restaurant in *The Killing Antidote*. Rain, snow, wind, storms and sky moods. All set from AltUI.**
 
 > **Jodi's Sky is the weather.** For the water on Jodi (wet skin, beads, drips, wet hair and clothes), add **[Jodi's Skin](https://github.com/BenenG47/JodisSkin)** - a separate mod that works with it or on its own.
 
@@ -12,12 +12,12 @@ A grey storm rolling over the towers, rain slanting past the windows in the gust
 
 ## What's new in 5.1
 
-- **A fourth map: the Fast Food Restaurant.** Rain, storms, night, wind and fog over the whole map, also on and under the elevated highways.
+- **A fourth map: Fast Food Restaurant.** Rain, storms, night, wind and fog over the whole map, also on and under the elevated highways.
 - **The green hazard fog stays**, day and night, under our weather. A slider can fade its look; **its damage stays the same.**
 - **At night the fog lies low**, so you can see the moon and the skyline.
 - **One settings tab per map:** Abandoned Hangar, Testing Grounds and Fast Food each get their own night brightness, moonlight, fog and lightning. 100 % looks like 5.0.
 - **Snow, on all four maps.** Tick **Snow instead of rain** (Sky & weather > Rain & storm). Rain strength picks Light, Normal or Heavy snow. With Random weather on, its rain comes down as snow, and heavy snow brings a blizzard now and then: strong wind and thick haze for a few minutes, then calm again.
-- **Snow settles.** On the ground of the Abandoned Hangar, Testing Grounds and the Fast Food Restaurant, it builds up over a few minutes of heavy snow, glitters, ripples in the wind and stays out from under roofs. In Jodi's Office it covers the roofs you see from her windows. It melts away after the snow stops. Footsteps crunch in it.
+- **Snow settles.** On the ground of Abandoned Hangar, Testing Grounds and Fast Food Restaurant, it builds up over a few minutes of heavy snow, glitters, ripples in the wind and stays out from under roofs. In Jodi's Office it covers the roofs you see from her windows. It melts away after the snow stops. Footsteps crunch in it.
 - **Flakes on Jodi's hair.** They gather while she's out in the snow and melt off after a minute or two, faster once she's under a roof. Snow never makes her wet.
 - **Snow settings:** Rain outside > **Snow** (amount, flake size, haze, snow on the ground and its thickness, snow on Jodi's hair); Wind > **Snow wind**.
 
@@ -37,7 +37,7 @@ A grey storm rolling over the towers, rain slanting past the windows in the gust
 
 **4.1:** a third map, Testing Grounds; wind you can see and hear, with a new "Wind" tab; Jodi reacts to what you can actually hear; quick wheel actions **Night on / off**, **Rain on / off**, **Fog on / off**; *Jodi's Office* first.
 
-**4.0:** a second map, the Abandoned Hangar, with real 3D rain you can walk through; the same rain in Jodi's Office; random weather; sky moods (Blood moon, Freezing blue, Cold grey day); water on Jodi (now Jodi's Skin); she can catch a cold; the "Jodi" tab (reactions, sneezing, flashlight while aiming); tabs and folding sections.
+**4.0:** a second map, Abandoned Hangar, with real 3D rain you can walk through; the same rain in Jodi's Office; random weather; sky moods (Blood moon, Freezing blue, Cold grey day); water on Jodi (now Jodi's Skin); she can catch a cold; the "Jodi" tab (reactions, sneezing, flashlight while aiming); tabs and folding sections.
 
 </details>
 
@@ -121,7 +121,7 @@ The 3D rain's and snow's look and sound.
 
 ## Good to know
 
-- It works in **Jodi's Office**, the **Abandoned Hangar**, **Testing Grounds** and the **Fast Food Restaurant**. Everywhere else it stays idle (Jodi's Skin works on every map).
+- It works in **Jodi's Office**, **Abandoned Hangar**, **Testing Grounds** and **Fast Food Restaurant**. Everywhere else it stays idle (Jodi's Skin works on every map).
 - On the Fast Food map, the green hazard fog looks thin from the highway at night, but its damage is the same there.
 - **Light on your PC:** whatever you switch off is not even loaded. The rain costs about 1 ms on a mid-range PC.
 - The street, the zombies and Jodi's gasps are **the game's own sounds**, straight from your game: a mod that replaces one of them is heard here too.
