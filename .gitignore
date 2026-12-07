@@ -5,3 +5,5 @@ images/AltUI Menu.png
 images/Morning.png
 # release zip (uploaded to Nexus / GitHub Releases, not committed)
 *.zip
+# the pak is too big for GitHub (100 MB file limit, 5.1 = 150 MB): it ships only inside the release zip
+JodisSky.pak

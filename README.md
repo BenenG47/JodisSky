@@ -1,18 +1,32 @@
-# Jodi's Sky - Weather Overhaul 5.0
+# Jodi's Sky - Weather Overhaul 5.1
 
-**Day, night, weather and a city that is still out there, for Jodi's Office, the Abandoned Hangar and Testing Grounds in *The Killing Antidote*. Rain, wind, storms and sky moods. All set from AltUI.**
+**Day, night, weather and a city that is still out there, for Jodi's Office, the Abandoned Hangar, Testing Grounds and the Fast Food Restaurant in *The Killing Antidote*. Rain, snow, wind, storms and sky moods. All set from AltUI.**
 
 > **Which version do I need?**
-> - **Jodi's Sky 5.0 (this one) = the weather only.** For the water on Jodi (wet skin, beads, drips, wet hair and clothes), add **[Jodi's Skin](https://github.com/BenenG47/JodisSkin)** - a separate mod that works with it or on its own.
+> - **Jodi's Sky 5.1 (this one) = the weather only.** For the water on Jodi (wet skin, beads, drips, wet hair and clothes), add **[Jodi's Skin](https://github.com/BenenG47/JodisSkin)** - a separate mod that works with it or on its own.
 > - **Jodi's Sky 4.2 - ALL IN ONE** (weather + water on Jodi, no Jodi's Skin needed) stays available as an optional download. **Don't combine 4.2 with Jodi's Skin.**
 
-A grey storm rolling over the towers, rain slanting past the windows in the gusts, thunder a few seconds after the flash. Or a quiet night under a red moon, the room lit only by her lamps, the street muffled far below. With Jodi's Skin, she gets soaked in it: rain beading on her skin, dripping from her chin and fingertips, her hair darkening as it soaks.
+A grey storm rolling over the towers, rain slanting past the windows in the gusts, thunder a few seconds after the flash. Or a quiet night under a red moon, the room lit only by her lamps, the street muffled far below. Or snow drifting past her windows all night, settling on the roofs below. With Jodi's Skin, she gets soaked in the rain: rain beading on her skin, dripping from her chin and fingertips, her hair darkening as it soaks.
 
-![Jodi soaked in the rain behind a fence, a red moon over the hangar (with Jodi's Skin)](images/v4_thumbnail.png)
+![Jodi curled up by her office window with a hot drink, snow falling over the city at night](images/v5_1_thumbnail.png)
 
 ---
 
-## What's new in 5.0
+## What's new in 5.1
+
+- **A fourth map: the Fast Food Restaurant.** Rain, storms, night, wind and fog over the whole map, also on and under the elevated highways.
+- **The green hazard fog stays**, day and night, under our weather. A slider can fade its look; **its damage stays the same.**
+- **At night the fog lies low**, so you can see the moon and the skyline.
+- **One settings tab per map:** Abandoned Hangar, Testing Grounds and Fast Food each get their own night brightness, moonlight, fog and lightning. 100 % looks like 5.0.
+- **Snow, on all four maps.** Tick **Snow instead of rain** (Sky & weather > Rain & storm). Rain strength picks Light, Normal or Heavy snow. With Random weather on, its rain comes down as snow, and heavy snow brings a blizzard now and then: strong wind and thick haze for a few minutes, then calm again.
+- **Snow settles.** On the ground of the Abandoned Hangar, Testing Grounds and the Fast Food Restaurant, it builds up over a few minutes of heavy snow, glitters, ripples in the wind and stays out from under roofs. In Jodi's Office it covers the roofs you see from her windows. It melts away after the snow stops. Footsteps crunch in it.
+- **Flakes on Jodi's hair.** They gather while she's out in the snow and melt off after a minute or two, faster once she's under a roof. Snow never makes her wet.
+- **Snow settings:** Rain outside > **Snow** (amount, flake size, haze, snow on the ground and its thickness, snow on Jodi's hair); Wind > **Snow wind**.
+
+<details>
+<summary>What was new in 5.0, 4.2, 4.1 and 4.0</summary>
+
+**5.0:**
 
 - **One job each: Jodi's Sky is the weather, [Jodi's Skin](https://github.com/BenenG47/JodisSkin) is the water on Jodi.** The water moved to its own mod, which can also make her wet without any rain, on any map. Together they work exactly like 4.2 did.
 - **Lighter:** Jodi's Sky alone carries no water code or textures at all.
@@ -20,9 +34,6 @@ A grey storm rolling over the towers, rain slanting past the windows in the gust
 - **Your 4.2 settings come along:** 5.0 keeps your weather settings, and the first time Jodi's Skin starts next to it, your 4.2 water settings move over to Jodi's Skin (once).
 - **Alone, she stays dry** but still catches a cold after a long soak, and the splashes still bounce off her (Jodi tab, *Splashes on Jodi*).
 - The first tab starts with a line telling you whether the water is drawn by Jodi's Skin, or that you can install it.
-
-<details>
-<summary>What was new in 4.2, 4.1 and 4.0</summary>
 
 **4.2:** much lighter on your PC (only what you switch on is loaded); drips only up close; rain washes blood & dirt off her skin; wet clothes that move; hair drips remembered per hairstyle; puddles dry slowly after the rain; fixes (see-through stockings, photo mode's depth of field, AltUI's *Clothes follow the body shape*, oil and the shower); new defaults. *Screen drops* gone for now.
 
@@ -48,7 +59,9 @@ No UE4SS needed. **Recommended:** [Jodi's Skin](https://github.com/BenenG47/Jodi
 
 ## Installation
 
-Copy `JodisSky.pak` into the game's `TheKillingAntidote\Mods\` folder (the game must be closed). For the water on Jodi, also install **Jodi's Skin** (`JodisSkin.pak`, same folder).
+Download **`JodisSky_5.1_WeatherOnly.zip`** from the [latest release](https://github.com/BenenG47/JodisSky/releases/latest) and copy the `JodisSky.pak` inside it into the game's `TheKillingAntidote\Mods\` folder (the game must be closed). For the water on Jodi, also install **Jodi's Skin** (`JodisSkin.pak`, same folder).
+
+**Updating from 5.0?** Replace `JodisSky.pak`. Your settings are kept; the new snow and per-map settings start at their defaults.
 
 **Updating from 4.2 (or older)?** Replace `JodisSky.pak` and add Jodi's Skin. Your weather settings are kept; your water settings move to Jodi's Skin the first time both run (the hair drip spots per hairstyle don't: place them again once). 5.0 saves to its own file, `JodisSky5.sav`, and never changes 4.2's `JodisSky.sav` - going back to 4.2 finds your old settings as they were.
 
@@ -62,7 +75,7 @@ Copy `JodisSky.pak` into the game's `TheKillingAntidote\Mods\` folder (the game 
 
 Open AltUI's **Mods** tab, then **Jodi's Sky**. Every tab ends with three buttons: **Reset this tab's sliders**, **Reset this tab (sliders and switches)**, and on the first tab **Reset ALL tabs**. With AltUI's "+" at the top of the page you can save any combination as your own preset tile. The mod also comes with three: *Crimson Deluge*, *Pale Moon Plague* and *Silent Chill*.
 
-**Settings guide (PDF):** every tab explained, group by group - [JodisSky_5.0_Settings_Guide.pdf](JodisSky_5.0_Settings_Guide.pdf).
+**Settings guide (PDF):** every tab explained, group by group - [JodisSky_5.1_Settings_Guide.pdf](JodisSky_5.1_Settings_Guide.pdf).
 
 **Quick wheel:** in AltUI's *Actions* tab, tick *Night on / off*, *Rain on / off* and *Fog on / off* (with icons) to put them in the wheel. *Fog on / off* remembers your fog and brings it back.
 
@@ -73,24 +86,30 @@ Open AltUI's **Mods** tab, then **Jodi's Sky**. Every tab ends with three button
 - **Street:** the city below, muffled by the glass, from the side of the street it happens in. *Calm ↔ Chaos* from long uneasy silences to a city still fighting all around you. *City* (glass, crashes, doors in the building; crows by day), *Zombies* (the Weeper, a Devourer's roar, the Nurse's laughter at night, someone running past…), *Screams*, *Gunfire*, the *Loudspeaker*. Sounds answer each other, and day and night feel different. On by default.
 - **Surprises:** *Occasional surprises* and *Uninvited*. What they do is in the spoiler section at the end.
 
+### Abandoned Hangar, Testing Grounds, Fast Food
+
+One tab per map, **Only on this map:** *Night brightness here*, *Moonlight here*, *Fog here* and *Lightning brightness here*, on top of the settings for every map (100 % = as on the other maps). If a foggy preset is too thick on one map, turn its *Fog here* down. Fast Food also has *Green hazard fog, look only*: it fades the hazard fog's look, never its damage.
+
 ### Sky & weather
 
 - **Clock:** *Follow the clock* switches day and night with your PC's time, at the hours you choose.
 - **Weather:** *Random weather* on, and the weather takes care of itself. *Heaviest random rain* and *Thickest random fog* cap it; *How long the weather lasts* slows or speeds the changes; *Sky moods* and their chance.
 - **Night & sky:** *Night*, *Night brightness*, *Sky colour* (cold blue ↔ red dusk), *Moonlight*, the moon's size, brightness and halo.
-- **Fog** and **Rain & storm:** *Rain*, *Rain strength* (without random weather), *Rain sound*, *Lightning*, *Thunder volume*. *Storm grows with the rain*: thunder only once the rain is heavy enough, and close only in the heaviest rain.
+- **Fog** and **Rain & storm:** *Rain*, *Snow instead of rain*, *Rain strength* (without random weather; with snow: Light, Normal or Heavy snow), *Rain sound*, *Lightning*, *Thunder volume*. *Storm grows with the rain*: thunder only once the rain is heavy enough, and close only in the heaviest rain.
 
 ### Rain outside
 
-The 3D rain's look and sound.
+The 3D rain's and snow's look and sound.
 
-- **In both maps:** *Drops* (amount, size, streaks; *Raindrop visibility* is the hangar's - the office has its own), *Veil & air* (the far rain veil, mist, haze around lights), *Sound* (rain heard indoors, drumming on roofs).
-- **Only where Jodi can walk outside (the hangar and Testing Grounds):** *Splashes* and ripples, *Ground spray*, *Puddles*, wet footsteps.
+- **On every map:** *Drops* (amount, size, streaks; *Raindrop visibility* is for the maps outside - the office has its own), *Veil & air* (the far rain veil, mist, haze around lights), *Sound* (rain heard indoors, drumming on roofs).
+- **Only where Jodi can walk outside (the hangar, Testing Grounds and Fast Food):** *Splashes* and ripples, *Ground spray*, *Puddles*, wet footsteps.
+- **Snow:** *Snow amount*, *Flake size*, *Snow haze*; *Snow on the ground* and its *Snow thickness* (on the ground outside, on the roofs seen from the office); *Snow on Jodi's hair*.
 
 ### Wind
 
 - **Hair & clothes:** *Hair and clothes wind*, *Hair freedom* and *Clothes freedom* (how far they may move; clothes clip above 200 %), *Gust size*, *Light-wind gusts*.
 - **Rain & drips:** *Wind slant* (without random weather), *Wind strength* (tones the wind down or up everywhere), *Gusts on rain*. (The wind on the drips is in Jodi's Skin.)
+- **Snow:** *Snow wind*, the wind while snow falls (without random weather; random weather brings its own blizzards).
 - **Wind sound:** its volume, how much is heard indoors, how muffled, how much the gusts swell it. *Wind sound layers* (folded): trees, lake, blowing and howling, and the wind speeds they start at.
 
 ### Jodi
@@ -104,7 +123,8 @@ The 3D rain's look and sound.
 
 ## Good to know
 
-- It works in **Jodi's Office**, the **Abandoned Hangar** and **Testing Grounds**. Everywhere else it stays idle (Jodi's Skin works on every map).
+- It works in **Jodi's Office**, the **Abandoned Hangar**, **Testing Grounds** and the **Fast Food Restaurant**. Everywhere else it stays idle (Jodi's Skin works on every map).
+- On the Fast Food map, the green hazard fog looks thin from the highway at night, but its damage is the same there.
 - **Light on your PC:** whatever you switch off is not even loaded. The rain costs about 1 ms on a mid-range PC.
 - The street, the zombies and Jodi's gasps are **the game's own sounds**, straight from your game: a mod that replaces one of them is heard here too.
 - Another mod that changes the office's or the hangar's lights at the same time will fight with it; use one at a time.
@@ -117,7 +137,7 @@ The 3D rain's look and sound.
 - **BenenG47**: the mod.
 - **Zyiakk**: [AltUI](https://github.com/Zyiakk/AltUI), whose Mods tab, tabs and quick wheel give Jodi's Sky its page.
 - **The Blueprint Loader's author**: [Blueprint Loader](https://www.nexusmods.com/thekillingantidote/mods/994).
-- **[Pixabay](https://pixabay.com)**: the thunder and wind recordings and Jodi's three sneezes (Pixabay Content License).
+- **[Pixabay](https://pixabay.com)**: the thunder and wind recordings, the footsteps in the snow and Jodi's three sneezes (Pixabay Content License).
 - **[Claude](https://claude.ai)** (Anthropic's AI): for doing most of the work.
 
 ---
